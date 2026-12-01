@@ -8,6 +8,7 @@ public class File_Utility {
 
 	public String getDataFromPropertiesFile(String key) throws IOException {
 		
+		//changed the file path
 		FileInputStream fis = new FileInputStream(
 			    "./src/main/resources/commondata.properties"
 			);

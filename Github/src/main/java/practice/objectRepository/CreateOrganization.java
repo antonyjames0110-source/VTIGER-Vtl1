@@ -14,8 +14,8 @@ public class CreateOrganization {
         PageFactory.initElements(driver, this);
     }
 
-    // Locators
 
+    
     @FindBy(linkText = "Organizations")
     private WebElement organizationsLink;
 
