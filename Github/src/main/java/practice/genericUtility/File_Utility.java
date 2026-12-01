@@ -9,7 +9,7 @@ public class File_Utility {
 	public String getDataFromPropertiesFile(String key) throws IOException {
 		
 		FileInputStream fis = new FileInputStream(
-			    "./configAppData/commondata.properties"
+			    "./src/main/resources/commondata.properties"
 			);
 		Properties pobj = new Properties();
 		pobj.load(fis);
