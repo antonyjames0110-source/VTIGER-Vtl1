@@ -101,7 +101,7 @@ public class CreateOrganizationTest {
 
         orgName = orgName + randomInt;
 
-        // Navigate to Organizations
+   
         orgPage.clickOrganizationsLink();
 
         // Click Create Organization
